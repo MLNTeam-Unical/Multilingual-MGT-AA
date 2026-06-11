@@ -98,7 +98,7 @@ Adapts the [mdok](https://arxiv.org/abs/2506.01702) multilingual MGT detector to
 
 ### OTBDetector &nbsp;`detectors/OTBDetector/`
 
-Adapts the contrastive learning-based [OTBDetector](https://aclanthology.org/2025.emnlp-main.1354/) — best-performing method in the OpenTuringBench benchmark — to the multilingual AA setting. Uses XLM-RoBERTa-large (replacing the original Longformer) for multilingual generalization. Classifies by distance to per-class centroids computed over training embeddings.
+Adapts the contrastive learning-based [OTBDetector](https://aclanthology.org/2025.emnlp-main.1354/) — best-performing method in the [OpenTuringBench benchmark](https://huggingface.co/datasets/MLNTeam-Unical/OpenTuringBench) — to the multilingual AA setting. Uses XLM-RoBERTa-large (replacing the original Longformer) for multilingual generalization. Classifies by distance to per-class centroids computed over training embeddings.
 
 
 ---
